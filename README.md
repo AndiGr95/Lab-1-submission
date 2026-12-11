@@ -1,13 +1,12 @@
 # Lab 1: a small coding agent with a local Ollama model
 
+[HANDOUT.md.md](HANDOUT.md).
 A coding agent written from scratch with only the Python standard library. A local model
 (Ollama) proposes one action per turn as JSON; the program checks permissions, runs the
 tool and sends the result back. The agent repaired a pricing bug in `target-service/`,
 and its permission checks blocked a prompt-injection attempt.
 
-- New to agents? Start with [START-HERE.md](START-HERE.md), then [DETAILS.md](DETAILS.md)
-  (simple explanations and diagrams).
-- The agent, how to run it, and honest results: [my-agent/README.md](my-agent/README.md).
+- The agent, how to run it, and results: [my-agent/README.md](my-agent/README.md).
 - Try the service yourself: `python3 playground/try_service.py`
   (add `--baseline` to see the original, broken version).
 - The service before and after the repair: `git diff baseline -- target-service/orders/pricing.py`.
