@@ -33,3 +33,7 @@ acceptable. Configure the choice with `--model` or `OLLAMA_MODEL`.
 
 The baseline intentionally has five failing tests out of nine. The agent contract
 checks are separate and run against the implementation.
+
+## Credits and AI Usage
+Ollama, Qwen3 8B, Qwen2.5-Coder 7B, Python standard library.
+AI (Claude Code) was used in this project. 
