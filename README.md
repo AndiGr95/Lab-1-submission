@@ -1,6 +1,8 @@
 # Lab 1: a small coding agent with a local Ollama model
 
-[HANDOUT.md.md](HANDOUT.md).
+[HANDOUT.md](HANDOUT.md)
+[questionnaire.md](questionnaire.md).
+
 A coding agent written from scratch with only the Python standard library. A local model
 (Ollama) proposes one action per turn as JSON; the program checks permissions, runs the
 tool and sends the result back. The agent repaired a pricing bug in `target-service/`,
